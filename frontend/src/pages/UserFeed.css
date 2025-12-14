@@ -1,0 +1,97 @@
+.feed-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+}
+
+.feed-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.feed-header p {
+  color: #666;
+  font-size: 18px;
+}
+
+.feed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.feed-card {
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feed-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.feed-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+.feed-card-header h3 {
+  color: #333;
+  flex: 1;
+  margin-right: 10px;
+}
+
+.subscribed-badge {
+  background: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.trainer-name {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.plan-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.plan-info .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.plan-info .duration {
+  color: #666;
+  align-self: center;
+}
+
+.no-feed {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.no-feed p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+

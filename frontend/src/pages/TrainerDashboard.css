@@ -1,0 +1,89 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: #333;
+}
+
+.plan-form {
+  margin-bottom: 30px;
+}
+
+.plan-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.plans-list h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.plan-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.plan-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #666;
+  margin-bottom: 15px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.plan-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 10px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.plan-info .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.plan-info .duration {
+  color: #666;
+  align-self: center;
+}
+
+.plan-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.plan-actions .btn {
+  flex: 1;
+}
+
+.no-plans {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  background: white;
+  border-radius: 8px;
+}
+

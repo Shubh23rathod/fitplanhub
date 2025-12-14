@@ -1,0 +1,108 @@
+.plan-details {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.plan-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.plan-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+.trainer-link {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.trainer-link:hover {
+  text-decoration: underline;
+}
+
+.plan-preview {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.preview-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.preview-item .label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.preview-item .value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.preview-item .price {
+  font-size: 32px;
+  color: #007bff;
+}
+
+.plan-full-details,
+.plan-preview-details {
+  margin-bottom: 30px;
+}
+
+.plan-full-details h2,
+.plan-preview-details h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: #666;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.preview-text {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.subscription-badge {
+  background: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.btn-large {
+  padding: 15px 30px;
+  font-size: 18px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.plan-actions {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
